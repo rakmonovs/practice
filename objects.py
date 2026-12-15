@@ -36,11 +36,15 @@ car_dict = dict(name="Toyota", year=2026, electric=True)
 # Mavjud bo‘lmagan dictionary kaliti bilan KeyErrorni sinaymiz
 try:
     print("passed here")
+    a = car_dict.speed
     result = (car_dict["origin"])
     print("result:", result)
-except KeyError as err:
+except Exception as err:
     print("No origin state property found:", err)
 else:
     print("Executed successfully without errors")
 finally:
     print("Final closing logic")
+
+# agar qaysidir hatoni topmoqchi bulsak buildins dan qidirar ekanmiz
+# lekin hatolarni uzni qizigi bulmay topmochi bulsak exception err dan foydalanar ekanamiz..
