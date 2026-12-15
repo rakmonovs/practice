@@ -8,20 +8,20 @@
 print("===== DEFINE  vs CALL =====")
 # build in function >print() type()
 # Function - reusable block of code!
-# Blocks in JAVA is like {}, but With  Python we use INDENTATION
+#  Blocks in JAVA is like {}, but With  Python we use INDENTATION
 
 
 # DEFINE
 
-# def greet(a):
-#     print(f"How u doing, {a}")
+def greet(a):
+    print(f"How u doing, {a}")
 
 
-# # CALL - execute
-# greet('JACK')
+# CALL - execute
+greet('JACK')
 
 
-#  define
+#  define > bunda biz paremetrlardan foydalanamiz
 def greet(c):
     print(f"Hey u good, {c}")
 
@@ -31,10 +31,27 @@ def greeting(b):
     return f"helooooooo {b}"
 
 
-# call
+# call > bunda biz argumentlardan foydalanamiz..
 
 result1 = greet("MAX")
 print("result1:", result1)
 
 result2 = greeting("John")
 print("result2", result2)
+
+
+print("=====  KEYWORD & DEFAULT ARGUMENTS  =====")
+
+
+# Define
+def give_greet(name, age):
+    print("give_greet is executed")
+    return f"Hi {name}, my name is Martin, I am  {age} years old"
+
+
+# Call
+result3 = give_greet("Jack", 24)
+print("result3:", result3)  # oddiy argument
+
+result4 = give_greet(name="Adam", age=26)
+print("result4:", result4)  # keyword argument
