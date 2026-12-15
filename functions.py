@@ -55,3 +55,17 @@ print("result3:", result3)  # oddiy argument
 
 result4 = give_greet(name="Adam", age=26)
 print("result4:", result4)  # keyword argument
+
+
+print("=====  SCOPE  =====")
+
+d = 10  # 3
+
+
+def calculate(e, d):  # 2
+    f = d * e  # 1
+    print(f"the f valu: {f}")
+
+
+# call
+calculate(7, 3)
