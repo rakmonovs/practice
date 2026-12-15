@@ -1,9 +1,3 @@
-''' OBJECTS
-[1] What is object  
-[2] Itreable objects & Range 
-[3] DICTIONARY
-[4] ERROR handling system
-'''
 
 '''
 OBJECTS

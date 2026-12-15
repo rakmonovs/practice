@@ -40,7 +40,7 @@ result2 = greeting("John")
 print("result2", result2)
 
 
-print("=====  KEYWORD & DEFAULT ARGUMENTS  =====")
+# print("=====  KEYWORD & DEFAULT ARGUMENTS  =====")
 
 
 # Define
@@ -69,3 +69,6 @@ def calculate(e, d):  # 2
 
 # call
 calculate(7, 3)
+
+#  buyeda brinchi block  ichidan izlayaptoi kegin esaa
+# parametrdan va undaham topa olmasa tshqaridan topar ekan
