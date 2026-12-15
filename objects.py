@@ -13,9 +13,9 @@ OBJECTS
 (4) Error handling system
 '''
 
-from math import ceil
 import array  # package/module
 import math   # package
+from math import ceil
 
 print("===== What is object =====")
 # An object has state and method properties.
@@ -32,3 +32,21 @@ print("result1:", result1)
 
 result2 = ceil(98.7)
 print("result2:", result2)
+
+
+print("===== Error handling system =====")
+
+
+car_dict = dict(name="Toyota", year=2026, electric=True)
+
+# Mavjud bo‘lmagan dictionary kaliti bilan KeyErrorni sinaymiz
+try:
+    print("passed here")
+    result = (car_dict["origin"])
+    print("result:", result)
+except KeyError as err:
+    print("No origin state property found:", err)
+else:
+    print("Executed successfully without errors")
+finally:
+    print("Final closing logic")
