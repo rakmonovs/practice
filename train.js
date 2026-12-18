@@ -1,3 +1,30 @@
+//. TASK K: 
+
+// Shunday function yozing, u string qabul qilsin va
+//  string ichidagi unli harflar sonini qaytarsin.
+// MASALAN: countVowels("string") return 1;
+
+function countVowels(str) {
+	const vowels = str.match(/[aeiou]/gi);
+	return vowels ? vowels.length : 0;
+}
+
+console.log(countVowels(" whatsUp man ")); // 3
+
+// countVowels funksiyasi string qabul qilib, ichidagi unli harflar sonini hisoblayabdi.
+// match(/[aeiou]/gi) barcha unli harflarni topadi; g — barchasini, i — katta-kichik harflarni farqlamasdan qidiradi.
+// Unlilar topilsa, ularning soni qaytariladi; topilmasa 0 qaytariladi.
+// console.log funksiyani misol matn bilan chaqirib, natijani konsolga chiqaradyapti va bizning natijamiz 3
+
+
+
+
+
+
+
+
+
+
 // TASK E: 
 
 // Shunday function tuzing, u bitta string argumentni
@@ -34,26 +61,26 @@
 
 // findDoublers — bu funksiya
 // str — tekshiriladigan string argument ni bildiradi
-function findDoublers(string) {
-  // Oldin uchragan harflarni saqlaydigan to'plam
-  const seen = new Set();
+// function findDoublers(string) {
+//   // Oldin uchragan harflarni saqlaydigan to'plam
+//   const seen = new Set();
 
-  // Stringdagi har bir belgidan o'tadi
-  for (let i = 0; i < string.length; i++) {
-    const letter = string[i];
+//   // Stringdagi har bir belgidan o'tadi
+//   for (let i = 0; i < string.length; i++) {
+//     const letter = string[i];
 
-    // Agar bu harf oldin uchragan bo'lsa, takrorlanganini topdik
-    if (seen.has(letter)) {
-      return true;
-    }
-    // Hozirgi harfni keyingi tekshiruvlar uchun saqlaydi
-    seen.add(letter);
-  }
+//     // Agar bu harf oldin uchragan bo'lsa, takrorlanganini topdik
+//     if (seen.has(letter)) {
+//       return true;
+//     }
+//     // Hozirgi harfni keyingi tekshiruvlar uchun saqlaydi
+//     seen.add(letter);
+//   }
+ 
+//   // Takrorlangan harf topilmadi
+//   return false;
+// }
 
-  // Takrorlangan harf topilmadi
-  return false;
-}
-
-console.log(findDoublers("hello")); // true
-console.log(findDoublers("world")); // false
-console.log(findDoublers("abca"));  // true
+// console.log(findDoublers("hello")); // true
+// console.log(findDoublers("world")); // false
+// console.log(findDoublers("abca"));  // true
